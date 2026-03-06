@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MicroGoal</string>
+    <string name="break_big_goals">Break big goals into micro steps.</string>
+    <string name="micro_goal_planner">MicroGoal Planner</string>
+</resources>
